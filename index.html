@@ -1,515 +1,1485 @@
 <!doctype html>
 <html lang="ja">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ひるブル団｜団員募集中</title>
-<meta name="description" content="古戦場の本戦出場を目指して、マイペースに楽しむ騎空団「ひるブル団」の団員募集ページです。団サポは最大レベル。まだ騎空団に入っていない方を歓迎します。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --sky-1:#5DB8F0;      /* 空の青（明るい） */
-    --sky-2:#2E8FD8;      /* 空の青（濃い） */
-    --sky-bg:#EEF7FD;     /* ページ背景 */
-    --navy:#1D3A5C;       /* 見出し */
-    --text:#2A3B4F;       /* 本文 */
-    --sub:#5A6B80;        /* 補足 */
-    --yellow:#FFD23F;     /* 差し色 */
-    --yellow-deep:#F2B705;
-    --card:#FFFFFF;
-    --line:#D6E8F5;
-    --radius:24px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
-    font-weight:500;color:var(--text);background:var(--sky-bg);
-    font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--sky-2)}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ひるブル団｜団員募集中</title>
+  <meta name="description" content="古戦場の本戦出場を目指して、マイペースに楽しむ騎空団「ひるブル団」の団員募集ページです。団サポは最大レベル。まだ騎空団に入っていない方を歓迎します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --sky-1: #5DB8F0;
+      /* 空の青（明るい） */
+      --sky-2: #2E8FD8;
+      /* 空の青（濃い） */
+      --sky-bg: #EEF7FD;
+      /* ページ背景 */
+      --navy: #1D3A5C;
+      /* 見出し */
+      --text: #2A3B4F;
+      /* 本文 */
+      --sub: #5A6B80;
+      /* 補足 */
+      --yellow: #FFD23F;
+      /* 差し色 */
+      --yellow-deep: #F2B705;
+      --card: #FFFFFF;
+      --line: #D6E8F5;
+      --radius: 24px;
+    }
 
-  /* ===== ヒーロー ===== */
-  .hero{
-    position:relative;overflow:hidden;
-    background:#8ED0F5 url("img/top.jpg") center 40% / cover no-repeat;
-    color:#fff;text-align:center;padding:40px 16px 0;
-    min-height:min(56vw,640px);display:flex;flex-direction:column;align-items:center;
-  }
-  .sun{position:absolute;top:28px;right:9%;width:84px;height:84px;border-radius:50%;
-    background:var(--yellow);box-shadow:0 0 0 14px rgba(255,210,63,.25),0 0 0 30px rgba(255,210,63,.12)}
-  .cloud{position:absolute;background:#fff;border-radius:999px;opacity:.95}
-  .cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
-  .c1{width:140px;height:40px;top:120px;left:-20px}
-  .c1::before{width:60px;height:60px;top:-28px;left:24px}
-  .c1::after{width:44px;height:44px;top:-18px;left:72px}
-  .c2{width:110px;height:32px;top:60px;left:62%;opacity:.8}
-  .c2::before{width:46px;height:46px;top:-22px;left:18px}
-  .c2::after{width:34px;height:34px;top:-14px;left:56px}
-  .c3{width:220px;height:60px;bottom:-14px;right:-30px}
-  .c3::before{width:100px;height:100px;top:-50px;left:40px}
-  .c3::after{width:70px;height:70px;top:-32px;left:120px}
-  .c4{width:260px;height:70px;bottom:-24px;left:-60px}
-  .c4::before{width:110px;height:110px;top:-56px;left:60px}
-  .c4::after{width:80px;height:80px;top:-36px;left:150px}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
 
-  .badge{display:inline-block;background:var(--yellow);color:var(--navy);
-    font-weight:900;font-size:14px;padding:4px 16px;border-radius:999px;letter-spacing:.05em}
-  .hero h1{font-size:clamp(44px,12vw,72px);font-weight:900;line-height:1.2;margin:16px 0 8px;
-    text-shadow:0 3px 0 rgba(29,58,92,.18);letter-spacing:.04em}
-  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:28%;
-    background:linear-gradient(180deg,rgba(238,247,253,0) 0%,var(--sky-bg) 100%);pointer-events:none}
-  .hero .logo{display:block;width:min(520px,88vw);height:auto;margin:0 auto;
-    filter:drop-shadow(0 6px 14px rgba(29,58,92,.35))}
-  .hero h1{margin:16px 0 0}
-  .lead{text-align:center;padding:8px 16px 8px;max-width:760px;margin:0 auto}
-  .tagline{font-size:clamp(17px,4.6vw,22px);font-weight:900;color:var(--navy);text-shadow:0 0 12px rgba(255,255,255,.9)}
-  .at{display:inline-flex;align-items:center;gap:8px;margin-top:16px;
-    background:#fff;border:2px solid var(--line);color:var(--navy);border-radius:999px;padding:8px 20px;font-weight:700}
-  .at b{font-size:20px;color:var(--sky-2)}
-  .lead .cta{margin-top:24px}
-  .btn{display:inline-block;background:var(--yellow);color:var(--navy);text-decoration:none;
-    font-weight:900;font-size:17px;padding:14px 32px;border-radius:999px;
-    box-shadow:0 4px 0 var(--yellow-deep);transition:transform .1s}
-  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--yellow-deep)}
-  .hero > *{position:relative;z-index:1}
+    html {
+      scroll-behavior: smooth
+    }
 
-  /* ===== 目次 ===== */
-  nav.toc{display:flex;gap:8px;overflow-x:auto;padding:16px;max-width:760px;margin:0 auto;
-    scrollbar-width:none}
-  nav.toc::-webkit-scrollbar{display:none}
-  nav.toc a{flex:none;background:#fff;border:2px solid var(--line);color:var(--navy);
-    text-decoration:none;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+    body {
+      font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--sky-bg);
+      font-size: 16px;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
 
-  /* ===== セクション ===== */
-  main{max-width:760px;margin:0 auto;padding:8px 16px 48px}
-  section{background:var(--card);border-radius:var(--radius);padding:32px 24px;margin-top:24px;
-    box-shadow:0 2px 0 var(--line)}
-  h2{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:900;color:var(--navy);
-    line-height:1.4;margin-bottom:16px}
-  h2 .ico{flex:none;width:40px;height:40px;border-radius:50%;background:var(--sky-bg);
-    display:grid;place-items:center;font-size:20px}
-  h3{font-size:18px;font-weight:900;color:var(--navy);margin:20px 0 4px}
-  p + p{margin-top:12px}
-  .note{color:var(--sub);font-size:15px}
+    a {
+      color: var(--sky-2)
+    }
 
-  /* 目標 */
-  .goals{display:grid;gap:12px;margin-top:8px}
-  .goal{border-radius:18px;padding:16px 20px;background:var(--sky-bg)}
-  .goal .when{display:inline-block;font-size:13px;font-weight:900;color:#fff;background:var(--sky-2);
-    border-radius:999px;padding:2px 12px}
-  .goal.next .when{background:var(--yellow);color:var(--navy)}
-  .goal .what{font-size:19px;font-weight:900;color:var(--navy);margin-top:6px}
+    /* ===== ヒーロー ===== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: #8ED0F5 url("img/top.jpg") center 40% / cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 40px 16px 0;
+      min-height: min(56vw, 640px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
 
-  /* チェックリスト */
-  ul.check{list-style:none;display:grid;gap:10px}
-  ul.check li{position:relative;padding-left:34px}
-  ul.check li::before{content:"";position:absolute;left:0;top:5px;width:22px;height:22px;border-radius:50%;
-    background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231D3A5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+    .sun {
+      position: absolute;
+      top: 28px;
+      right: 9%;
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: var(--yellow);
+      box-shadow: 0 0 0 14px rgba(255, 210, 63, .25), 0 0 0 30px rgba(255, 210, 63, .12)
+    }
 
-  /* 番号リスト */
-  ol.num{list-style:none;counter-reset:n;display:grid;gap:14px}
-  ol.num > li{counter-increment:n;position:relative;padding-left:44px}
-  ol.num > li::before{content:counter(n);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;
-    background:var(--sky-2);color:#fff;font-weight:900;display:grid;place-items:center;font-size:15px}
+    .cloud {
+      position: absolute;
+      background: #fff;
+      border-radius: 999px;
+      opacity: .95
+    }
 
-  /* ルール */
-  .rules{display:grid;gap:12px}
-  .rule{border:2px solid var(--line);border-radius:18px;padding:16px 18px}
-  .rule h3{margin:0 0 6px;display:flex;align-items:center;gap:10px}
-  .rule h3 .n{flex:none;width:28px;height:28px;border-radius:8px;background:var(--navy);color:#fff;
-    display:grid;place-items:center;font-size:14px}
-  .rule .sub{margin-top:8px;background:var(--sky-bg);border-radius:12px;padding:10px 14px;font-size:15px}
-  .rule .sub b{color:var(--navy)}
+    .cloud::before,
+    .cloud::after {
+      content: "";
+      position: absolute;
+      background: #fff;
+      border-radius: 50%
+    }
 
-  /* 退団 */
-  .why{background:#FFF8DC;border-radius:18px;padding:16px 20px;margin-bottom:16px}
-  .why b{color:var(--navy)}
+    .c1 {
+      width: 140px;
+      height: 40px;
+      top: 120px;
+      left: -20px
+    }
 
-  /* 入団の流れ */
-  .steps{list-style:none;counter-reset:s;display:grid;gap:0}
-  .steps li{counter-increment:s;position:relative;padding:0 0 24px 56px}
-  .steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:40px;height:40px;border-radius:50%;
-    background:var(--yellow);color:var(--navy);font-weight:900;font-size:18px;display:grid;place-items:center}
-  .steps li::after{content:"";position:absolute;left:19px;top:40px;bottom:2px;width:2px;background:var(--line)}
-  .steps li:last-child{padding-bottom:0}
-  .steps li:last-child::after{display:none}
-  .idbox{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
-    margin-top:10px;background:var(--sky-bg);border-radius:14px;padding:10px 14px}
-  .idbox .id{font-size:22px;font-weight:900;color:var(--navy);letter-spacing:.08em}
-  .copy{border:none;background:var(--navy);color:#fff;font-family:inherit;font-weight:700;font-size:14px;
-    padding:8px 16px;border-radius:999px;cursor:pointer}
+    .c1::before {
+      width: 60px;
+      height: 60px;
+      top: -28px;
+      left: 24px
+    }
 
-  /* FAQ */
-  details{border-bottom:2px solid var(--line);padding:14px 0}
-  details:last-child{border-bottom:none}
-  summary{cursor:pointer;font-weight:900;color:var(--navy);list-style:none;position:relative;padding-right:28px}
-  summary::-webkit-details-marker{display:none}
-  summary::before{content:"Q.";color:var(--sky-2);margin-right:6px}
-  summary::after{content:"＋";position:absolute;right:0;top:0;color:var(--sky-2)}
-  details[open] summary::after{content:"－"}
-  details p{margin-top:8px;padding-left:24px}
+    .c1::after {
+      width: 44px;
+      height: 44px;
+      top: -18px;
+      left: 72px
+    }
 
-  /* 団長より */
-  .message{background:linear-gradient(180deg,#fff 0%,#F4FAFE 100%)}
-  .message .sign{text-align:right;font-weight:900;color:var(--navy);margin-top:16px}
+    .c2 {
+      width: 110px;
+      height: 32px;
+      top: 60px;
+      left: 62%;
+      opacity: .8
+    }
 
-  /* 団長プロフィール */
-  .profile{margin-top:28px;border-top:2px dashed var(--line);padding-top:8px}
-  .profile dl{display:grid;gap:10px;margin-top:12px}
-  .profile dl > div{display:grid;grid-template-columns:7.5em 1fr;gap:8px;align-items:start}
-  .profile dt{font-weight:900;color:var(--sub);font-size:14px;padding-top:3px}
-  .profile dd{display:flex;flex-wrap:wrap;gap:6px}
-  .profile .tag{background:var(--sky-bg);color:var(--navy);font-weight:700;font-size:14px;
-    border-radius:999px;padding:2px 12px}
-  .profile .asof{font-size:13px;color:var(--sub);margin-left:4px;align-self:center}
-  .xembed{margin-top:24px;display:flex;justify-content:center}
-  .xembed .twitter-tweet{margin:0 !important}
-  .xembed blockquote a{font-weight:700}
+    .c2::before {
+      width: 46px;
+      height: 46px;
+      top: -22px;
+      left: 18px
+    }
 
-  /* ===== 見出し（参考サイトの部品：英字ラベル＋ライン＋丸ノード＋◆） ===== */
-  .sec-head{margin-bottom:18px}
-  .sec-head .en{display:flex;align-items:center;gap:8px;font-family:"Cinzel",serif;font-weight:700;
-    font-size:13px;letter-spacing:.14em;color:var(--sky-2);line-height:1.4}
-  .sec-head .en::before{content:"";width:8px;height:8px;background:var(--yellow);transform:rotate(45deg);
-    box-shadow:0 0 0 2px #fff,0 0 0 3px var(--yellow-deep)}
-  .sec-head h2{display:flex;align-items:center;gap:14px;margin:4px 0 0}
-  .sec-head h2 .t{flex:none}
-  .sec-head .hline{flex:1;min-width:24px;height:2px;position:relative;
-    background:linear-gradient(90deg,var(--sky-1),rgba(93,184,240,.15))}
-  .sec-head .hline::after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:12px;border-radius:50%;
-    transform:translateY(-50%);background:var(--sky-2);box-shadow:0 0 0 3px #fff,0 0 0 4.5px var(--sky-1)}
-  @media (min-width:640px){
-    main > section:nth-of-type(even) .sec-head{text-align:right}
-    main > section:nth-of-type(even) .sec-head .en{justify-content:flex-end}
-    main > section:nth-of-type(even) .sec-head h2{flex-direction:row-reverse}
-    main > section:nth-of-type(even) .sec-head .hline{background:linear-gradient(270deg,var(--sky-1),rgba(93,184,240,.15))}
-    main > section:nth-of-type(even) .sec-head .hline::after{right:auto;left:-6px}
-  }
-  .en-orn{display:flex;align-items:center;justify-content:center;gap:12px;font-family:"Cinzel",serif;font-weight:700;
-    font-size:14px;letter-spacing:.2em;color:var(--sky-2);margin-bottom:8px}
-  .en-orn::before,.en-orn::after{content:"";width:9px;height:9px;background:var(--yellow);transform:rotate(45deg);
-    box-shadow:0 0 0 2px #fff,0 0 0 3px var(--yellow-deep)}
+    .c2::after {
+      width: 34px;
+      height: 34px;
+      top: -14px;
+      left: 56px
+    }
 
-  /* ===== ふわっと出る動き ===== */
-  .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-  .js .reveal.is-in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){ .js .reveal{opacity:1;transform:none;transition:none} }
+    .c3 {
+      width: 220px;
+      height: 60px;
+      bottom: -14px;
+      right: -30px
+    }
 
-  /* ===== トーン調整：シンプル＋少しかわいい（幼さを抑える） ===== */
-  :root{--radius:14px}
-  body{font-family:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;font-weight:500;letter-spacing:.02em}
-  h2,h3,.goal .what,.btn,.at,.badge{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif}
-  h2{font-size:22px;font-weight:700}
-  h3,.goal .what,.btn,.badge{font-weight:700}
-  section{box-shadow:none;border:1px solid var(--line);padding:32px 24px}
-  .badge{font-size:12px;padding:3px 14px;letter-spacing:.12em}
-  .btn{box-shadow:none;border-radius:10px;padding:13px 36px;font-size:16px;transition:background .2s}
-  .btn:hover{background:var(--yellow-deep)}
-  .btn:active{transform:none;box-shadow:none}
-  .at{border:1px solid var(--line);border-radius:10px;font-weight:500}
-  .at b{font-weight:700}
-  nav.toc a{border:none;background:transparent;border-bottom:1px solid transparent;border-radius:0;
-    padding:4px 6px;font-weight:500;color:var(--sub)}
-  nav.toc a:hover{color:var(--navy);border-bottom-color:var(--yellow)}
-  .goal{border-radius:10px;background:transparent;border:1px solid var(--line)}
-  .goal .when{border-radius:4px;font-weight:700}
-  .rule{border-width:1px;border-radius:10px}
-  .rule h3 .n{border-radius:4px;width:24px;height:24px;font-size:13px;font-family:"Cinzel",serif}
-  .rule .sub{border-radius:8px}
-  .why{border-radius:10px;background:#FFFBEA;border-left:3px solid var(--yellow)}
-  ul.check li{padding-left:24px}
-  ul.check li::before{width:8px;height:8px;top:11px;left:4px;border-radius:0;transform:rotate(45deg);
-    background:var(--yellow);box-shadow:0 0 0 2px #fff,0 0 0 3px var(--yellow-deep)}
-  ol.num > li{padding-left:36px}
-  ol.num > li::before{width:24px;height:24px;font-size:13px;background:transparent;color:var(--sky-2);
-    border:1px solid var(--sky-1);top:3px;font-family:"Cinzel",serif;font-weight:700}
-  .steps li::before{background:#fff;border:1.5px solid var(--yellow-deep);font-family:"Cinzel",serif;font-size:16px;width:36px;height:36px}
-  .steps li::after{left:17px;top:36px;width:1px}
-  .idbox{border-radius:10px}
-  .copy{border-radius:8px}
-  .profile .tag{border-radius:4px;font-weight:500}
-  summary{font-weight:700}
+    .c3::before {
+      width: 100px;
+      height: 100px;
+      top: -50px;
+      left: 40px
+    }
 
-  footer .foot-link{display:inline-block;margin-bottom:10px;font-weight:700;color:var(--sky-2)}
-  footer .rights{display:inline-block;margin-top:8px}
-  footer a{color:var(--sub)}
-  /* ===== 方向転換：タグとメリット ===== */
-  .pills{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
-  .pills li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:14px;color:var(--navy)}
-  .merits{display:grid;gap:12px;margin-top:16px}
-  .merit{position:relative;border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 62px;background:#fff}
-  .merit .mn{position:absolute;left:16px;top:16px;font-family:"Cinzel",serif;font-weight:700;font-size:22px;color:var(--yellow-deep);line-height:1}
-  .merit h3{margin:0 0 4px}
-  .merit p{font-size:15px}
-  @media (min-width:640px){ .merits{grid-template-columns:1fr 1fr} }
+    .c3::after {
+      width: 70px;
+      height: 70px;
+      top: -32px;
+      left: 120px
+    }
 
-  /* ===== CTA 2つ並び ＋ 目次を2段に ===== */
-  .lead .cta{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
-  .btn-sub{background:#fff;color:var(--navy);border:1.5px solid var(--sky-1)}
-  .btn-sub:hover{background:var(--sky-bg)}
-  @media (max-width:420px){ .lead .cta .btn{padding:13px 18px;font-size:15px} }
-  nav.toc{flex-wrap:wrap;justify-content:flex-start;overflow-x:visible;row-gap:4px;column-gap:6px}
+    .c4 {
+      width: 260px;
+      height: 70px;
+      bottom: -24px;
+      left: -60px
+    }
 
-  footer{text-align:center;color:var(--sub);font-size:13px;padding:24px 16px 40px;line-height:1.7}
+    .c4::before {
+      width: 110px;
+      height: 110px;
+      top: -56px;
+      left: 60px
+    }
 
-  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);
-    background:var(--navy);color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;font-size:14px;
-    transition:transform .25s,opacity .25s;z-index:10;opacity:0;pointer-events:none}
-  .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+    .c4::after {
+      width: 80px;
+      height: 80px;
+      top: -36px;
+      left: 150px
+    }
 
-  @media (max-width:639px){ .hero{min-height:440px;background-position:28% center;padding-top:32px} }
-  @media (min-width:640px){
-    section{padding:40px 40px}
-    .goals{grid-template-columns:1fr 1fr}
-  }
-</style>
-<script>document.documentElement.className+=" js";</script>
+    .badge {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--navy);
+      font-weight: 900;
+      font-size: 14px;
+      padding: 4px 16px;
+      border-radius: 999px;
+      letter-spacing: .05em
+    }
+
+    .hero h1 {
+      font-size: clamp(44px, 12vw, 72px);
+      font-weight: 900;
+      line-height: 1.2;
+      margin: 16px 0 8px;
+      text-shadow: 0 3px 0 rgba(29, 58, 92, .18);
+      letter-spacing: .04em
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 28%;
+      background: linear-gradient(180deg, rgba(238, 247, 253, 0) 0%, var(--sky-bg) 100%);
+      pointer-events: none
+    }
+
+    .hero .logo {
+      display: block;
+      width: min(520px, 88vw);
+      height: auto;
+      margin: 0 auto;
+      filter: drop-shadow(0 6px 14px rgba(29, 58, 92, .35))
+    }
+
+    .hero h1 {
+      margin: 16px 0 0
+    }
+
+    .lead {
+      text-align: center;
+      padding: 8px 16px 8px;
+      max-width: 760px;
+      margin: 0 auto
+    }
+
+    .tagline {
+      font-size: clamp(17px, 4.6vw, 22px);
+      font-weight: 900;
+      color: var(--navy);
+      text-shadow: 0 0 12px rgba(255, 255, 255, .9)
+    }
+
+    .at {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      background: #fff;
+      border: 2px solid var(--line);
+      color: var(--navy);
+      border-radius: 999px;
+      padding: 8px 20px;
+      font-weight: 700
+    }
+
+    .at b {
+      font-size: 20px;
+      color: var(--sky-2)
+    }
+
+    .lead .cta {
+      margin-top: 24px
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 17px;
+      padding: 14px 32px;
+      border-radius: 999px;
+      box-shadow: 0 4px 0 var(--yellow-deep);
+      transition: transform .1s
+    }
+
+    .btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 var(--yellow-deep)
+    }
+
+    .hero>* {
+      position: relative;
+      z-index: 1
+    }
+
+    /* ===== 目次 ===== */
+    nav.toc {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 16px;
+      max-width: 760px;
+      margin: 0 auto;
+      scrollbar-width: none
+    }
+
+    nav.toc::-webkit-scrollbar {
+      display: none
+    }
+
+    nav.toc a {
+      flex: none;
+      background: #fff;
+      border: 2px solid var(--line);
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 6px 14px;
+      border-radius: 999px
+    }
+
+    /* ===== セクション ===== */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 8px 16px 48px
+    }
+
+    section {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      margin-top: 24px;
+      box-shadow: 0 2px 0 var(--line)
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.4;
+      margin-bottom: 16px
+    }
+
+    h2 .ico {
+      flex: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--sky-bg);
+      display: grid;
+      place-items: center;
+      font-size: 20px
+    }
+
+    h3 {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--navy);
+      margin: 20px 0 4px
+    }
+
+    p+p {
+      margin-top: 12px
+    }
+
+    .note {
+      color: var(--sub);
+      font-size: 15px
+    }
+
+    /* 目標 */
+    .goals {
+      display: grid;
+      gap: 12px;
+      margin-top: 8px
+    }
+
+    .goal {
+      border-radius: 18px;
+      padding: 16px 20px;
+      background: var(--sky-bg)
+    }
+
+    .goal .when {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 900;
+      color: #fff;
+      background: var(--sky-2);
+      border-radius: 999px;
+      padding: 2px 12px
+    }
+
+    .goal.next .when {
+      background: var(--yellow);
+      color: var(--navy)
+    }
+
+    .goal .what {
+      font-size: 19px;
+      font-weight: 900;
+      color: var(--navy);
+      margin-top: 6px
+    }
+
+    /* チェックリスト */
+    ul.check {
+      list-style: none;
+      display: grid;
+      gap: 10px
+    }
+
+    ul.check li {
+      position: relative;
+      padding-left: 34px
+    }
+
+    ul.check li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231D3A5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat
+    }
+
+    /* 番号リスト */
+    ol.num {
+      list-style: none;
+      counter-reset: n;
+      display: grid;
+      gap: 14px
+    }
+
+    ol.num>li {
+      counter-increment: n;
+      position: relative;
+      padding-left: 44px
+    }
+
+    ol.num>li::before {
+      content: counter(n);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--sky-2);
+      color: #fff;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      font-size: 15px
+    }
+
+    /* ルール */
+    .rules {
+      display: grid;
+      gap: 12px
+    }
+
+    .rule {
+      border: 2px solid var(--line);
+      border-radius: 18px;
+      padding: 16px 18px
+    }
+
+    .rule h3 {
+      margin: 0 0 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    .rule h3 .n {
+      flex: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 14px
+    }
+
+    .rule .sub {
+      margin-top: 8px;
+      background: var(--sky-bg);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 15px
+    }
+
+    .rule .sub b {
+      color: var(--navy)
+    }
+
+    /* 退団 */
+    .why {
+      background: #FFF8DC;
+      border-radius: 18px;
+      padding: 16px 20px;
+      margin-bottom: 16px
+    }
+
+    .why b {
+      color: var(--navy)
+    }
+
+    /* 入団の流れ */
+    .steps {
+      list-style: none;
+      counter-reset: s;
+      display: grid;
+      gap: 0
+    }
+
+    .steps li {
+      counter-increment: s;
+      position: relative;
+      padding: 0 0 24px 56px
+    }
+
+    .steps li::before {
+      content: counter(s);
+      position: absolute;
+      left: 0;
+      top: -2px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--yellow);
+      color: var(--navy);
+      font-weight: 900;
+      font-size: 18px;
+      display: grid;
+      place-items: center
+    }
+
+    .steps li::after {
+      content: "";
+      position: absolute;
+      left: 19px;
+      top: 40px;
+      bottom: 2px;
+      width: 2px;
+      background: var(--line)
+    }
+
+    .steps li:last-child {
+      padding-bottom: 0
+    }
+
+    .steps li:last-child::after {
+      display: none
+    }
+
+    .idbox {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+      background: var(--sky-bg);
+      border-radius: 14px;
+      padding: 10px 14px
+    }
+
+    .idbox .id {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: .08em
+    }
+
+    .copy {
+      border: none;
+      background: var(--navy);
+      color: #fff;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer
+    }
+
+    /* FAQ */
+    details {
+      border-bottom: 2px solid var(--line);
+      padding: 14px 0
+    }
+
+    details:last-child {
+      border-bottom: none
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 900;
+      color: var(--navy);
+      list-style: none;
+      position: relative;
+      padding-right: 28px
+    }
+
+    summary::-webkit-details-marker {
+      display: none
+    }
+
+    summary::before {
+      content: "Q.";
+      color: var(--sky-2);
+      margin-right: 6px
+    }
+
+    summary::after {
+      content: "＋";
+      position: absolute;
+      right: 0;
+      top: 0;
+      color: var(--sky-2)
+    }
+
+    details[open] summary::after {
+      content: "－"
+    }
+
+    details p {
+      margin-top: 8px;
+      padding-left: 24px
+    }
+
+    /* 団長より */
+    .message {
+      background: linear-gradient(180deg, #fff 0%, #F4FAFE 100%)
+    }
+
+    .message .sign {
+      text-align: right;
+      font-weight: 900;
+      color: var(--navy);
+      margin-top: 16px
+    }
+
+    /* 団長プロフィール */
+    .profile {
+      margin-top: 28px;
+      border-top: 2px dashed var(--line);
+      padding-top: 8px
+    }
+
+    .profile dl {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px
+    }
+
+    .profile dl>div {
+      display: grid;
+      grid-template-columns: 7.5em 1fr;
+      gap: 8px;
+      align-items: start
+    }
+
+    .profile dt {
+      font-weight: 900;
+      color: var(--sub);
+      font-size: 14px;
+      padding-top: 3px
+    }
+
+    .profile dd {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px
+    }
+
+    .profile .tag {
+      background: var(--sky-bg);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14px;
+      border-radius: 999px;
+      padding: 2px 12px
+    }
+
+    .profile .asof {
+      font-size: 13px;
+      color: var(--sub);
+      margin-left: 4px;
+      align-self: center
+    }
+
+    .xembed {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center
+    }
+
+    .xembed .twitter-tweet {
+      margin: 0 !important
+    }
+
+    .xembed blockquote a {
+      font-weight: 700
+    }
+
+    /* ===== 見出し（参考サイトの部品：英字ラベル＋ライン＋丸ノード＋◆） ===== */
+    .sec-head {
+      margin-bottom: 18px
+    }
+
+    .sec-head .en {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .14em;
+      color: var(--sky-2);
+      line-height: 1.4
+    }
+
+    .sec-head .en::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      background: var(--yellow);
+      transform: rotate(45deg);
+      box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--yellow-deep)
+    }
+
+    .sec-head h2 {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 4px 0 0
+    }
+
+    .sec-head h2 .t {
+      flex: none
+    }
+
+    .sec-head .hline {
+      flex: 1;
+      min-width: 24px;
+      height: 2px;
+      position: relative;
+      background: linear-gradient(90deg, var(--sky-1), rgba(93, 184, 240, .15))
+    }
+
+    .sec-head .hline::after {
+      content: "";
+      position: absolute;
+      right: -6px;
+      top: 50%;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      transform: translateY(-50%);
+      background: var(--sky-2);
+      box-shadow: 0 0 0 3px #fff, 0 0 0 4.5px var(--sky-1)
+    }
+
+    @media (min-width:640px) {
+      main>section:nth-of-type(even) .sec-head {
+        text-align: right
+      }
+
+      main>section:nth-of-type(even) .sec-head .en {
+        justify-content: flex-end
+      }
+
+      main>section:nth-of-type(even) .sec-head h2 {
+        flex-direction: row-reverse
+      }
+
+      main>section:nth-of-type(even) .sec-head .hline {
+        background: linear-gradient(270deg, var(--sky-1), rgba(93, 184, 240, .15))
+      }
+
+      main>section:nth-of-type(even) .sec-head .hline::after {
+        right: auto;
+        left: -6px
+      }
+    }
+
+    .en-orn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: .2em;
+      color: var(--sky-2);
+      margin-bottom: 8px
+    }
+
+    .en-orn::before,
+    .en-orn::after {
+      content: "";
+      width: 9px;
+      height: 9px;
+      background: var(--yellow);
+      transform: rotate(45deg);
+      box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--yellow-deep)
+    }
+
+    /* ===== ふわっと出る動き ===== */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s ease, transform .7s ease
+    }
+
+    .js .reveal.is-in {
+      opacity: 1;
+      transform: none
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none
+      }
+    }
+
+    /* ===== トーン調整：シンプル＋少しかわいい（幼さを抑える） ===== */
+    :root {
+      --radius: 14px
+    }
+
+    body {
+      font-family: "Zen Kaku Gothic New", "Hiragino Sans", sans-serif;
+      font-weight: 500;
+      letter-spacing: .02em
+    }
+
+    h2,
+    h3,
+    .goal .what,
+    .btn,
+    .at,
+    .badge {
+      font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 700
+    }
+
+    h3,
+    .goal .what,
+    .btn,
+    .badge {
+      font-weight: 700
+    }
+
+    section {
+      box-shadow: none;
+      border: 1px solid var(--line);
+      padding: 32px 24px
+    }
+
+    .badge {
+      font-size: 12px;
+      padding: 3px 14px;
+      letter-spacing: .12em
+    }
+
+    .btn {
+      box-shadow: none;
+      border-radius: 10px;
+      padding: 13px 36px;
+      font-size: 16px;
+      transition: background .2s
+    }
+
+    .btn:hover {
+      background: var(--yellow-deep)
+    }
+
+    .btn:active {
+      transform: none;
+      box-shadow: none
+    }
+
+    .at {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-weight: 500
+    }
+
+    .at b {
+      font-weight: 700
+    }
+
+    nav.toc a {
+      border: none;
+      background: transparent;
+      border-bottom: 1px solid transparent;
+      border-radius: 0;
+      padding: 4px 6px;
+      font-weight: 500;
+      color: var(--sub)
+    }
+
+    nav.toc a:hover {
+      color: var(--navy);
+      border-bottom-color: var(--yellow)
+    }
+
+    .goal {
+      border-radius: 10px;
+      background: transparent;
+      border: 1px solid var(--line)
+    }
+
+    .goal .when {
+      border-radius: 4px;
+      font-weight: 700
+    }
+
+    .rule {
+      border-width: 1px;
+      border-radius: 10px
+    }
+
+    .rule h3 .n {
+      border-radius: 4px;
+      width: 24px;
+      height: 24px;
+      font-size: 13px;
+      font-family: "Cinzel", serif
+    }
+
+    .rule .sub {
+      border-radius: 8px
+    }
+
+    .why {
+      border-radius: 10px;
+      background: #FFFBEA;
+      border-left: 3px solid var(--yellow)
+    }
+
+    ul.check li {
+      padding-left: 24px
+    }
+
+    ul.check li::before {
+      width: 8px;
+      height: 8px;
+      top: 11px;
+      left: 4px;
+      border-radius: 0;
+      transform: rotate(45deg);
+      background: var(--yellow);
+      box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--yellow-deep)
+    }
+
+    ol.num>li {
+      padding-left: 36px
+    }
+
+    ol.num>li::before {
+      width: 24px;
+      height: 24px;
+      font-size: 13px;
+      background: transparent;
+      color: var(--sky-2);
+      border: 1px solid var(--sky-1);
+      top: 3px;
+      font-family: "Cinzel", serif;
+      font-weight: 700
+    }
+
+    .steps li::before {
+      background: #fff;
+      border: 1.5px solid var(--yellow-deep);
+      font-family: "Cinzel", serif;
+      font-size: 16px;
+      width: 36px;
+      height: 36px
+    }
+
+    .steps li::after {
+      left: 17px;
+      top: 36px;
+      width: 1px
+    }
+
+    .idbox {
+      border-radius: 10px
+    }
+
+    .copy {
+      border-radius: 8px
+    }
+
+    .profile .tag {
+      border-radius: 4px;
+      font-weight: 500
+    }
+
+    summary {
+      font-weight: 700
+    }
+
+    footer .foot-link {
+      display: inline-block;
+      margin-bottom: 10px;
+      font-weight: 700;
+      color: var(--sky-2)
+    }
+
+    footer .rights {
+      display: inline-block;
+      margin-top: 8px
+    }
+
+    footer a {
+      color: var(--sub)
+    }
+
+    /* ===== 方向転換：タグとメリット ===== */
+    .pills {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px
+    }
+
+    .pills li {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-family: "Zen Maru Gothic", sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--navy)
+    }
+
+    .merits {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px
+    }
+
+    .merit {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px 16px 62px;
+      background: #fff
+    }
+
+    .merit .mn {
+      position: absolute;
+      left: 16px;
+      top: 16px;
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--yellow-deep);
+      line-height: 1
+    }
+
+    .merit h3 {
+      margin: 0 0 4px
+    }
+
+    .merit p {
+      font-size: 15px
+    }
+
+    @media (min-width:640px) {
+      .merits {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+
+    /* ===== CTA 2つ並び ＋ 目次を2段に ===== */
+    .lead .cta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px
+    }
+
+    .btn-sub {
+      background: #fff;
+      color: var(--navy);
+      border: 1.5px solid var(--sky-1)
+    }
+
+    .btn-sub:hover {
+      background: var(--sky-bg)
+    }
+
+    @media (max-width:420px) {
+      .lead .cta .btn {
+        padding: 13px 18px;
+        font-size: 15px
+      }
+    }
+
+    nav.toc {
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      overflow-x: visible;
+      row-gap: 4px;
+      column-gap: 6px
+    }
+
+    footer {
+      text-align: center;
+      color: var(--sub);
+      font-size: 13px;
+      padding: 24px 16px 40px;
+      line-height: 1.7
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--navy);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: transform .25s, opacity .25s;
+      z-index: 10;
+      opacity: 0;
+      pointer-events: none
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1
+    }
+
+    @media (max-width:639px) {
+      .hero {
+        min-height: 440px;
+        background-position: 28% center;
+        padding-top: 32px
+      }
+    }
+
+    @media (min-width:640px) {
+      section {
+        padding: 40px 40px
+      }
+
+      .goals {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+  </style>
+  <script>document.documentElement.className += " js";</script>
 </head>
+
 <body>
 
-<header class="hero">
-  <span class="badge">団員募集中</span>
-  <h1><img class="logo" src="img/logo.png" alt="ひるブル団" width="1000" height="383"></h1>
-</header>
+  <header class="hero">
+    <span class="badge">団員募集中</span>
+    <h1><img class="logo" src="img/logo.png" alt="ひるブル団" width="1000" height="383"></h1>
+  </header>
 
-<div class="lead">
-  <p class="en-orn"><span>Welcome Aboard</span></p>
-  <p class="tagline">ひとりの空って、<br>ちょっともったいない。<br>団に入ると、もっと遊べます。</p>
-  <ul class="pills"><li>古戦場の本戦を目指す</li><li>団サポ最大レベル</li><li>ノルマなし</li></ul>
-  <div class="cta"><a class="btn" href="#join">入団の流れを見る</a><a class="btn btn-sub" href="notes/">攻略ノートを見る</a></div>
-</div>
-
-<nav class="toc" aria-label="目次">
-  <a href="#merit">団に入ると</a>
-  <a href="#about">どんな団？</a>
-  <a href="#goal">目標</a>
-  <a href="#welcome">歓迎する方</a>
-  <a href="#rules">ルール</a>
-  <a href="#leave">退団について</a>
-  <a href="#join">入団の流れ</a>
-  <a href="#faq">よくある質問</a>
-</nav>
-
-<main>
-
-  <section class="reveal" id="merit">
-    <div class="sec-head"><p class="en">Merits</p><h2><span class="t">団に入るとできること</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <p>グラブルは、騎空団に入るとできることが増えます。ひるブル団なら、入団したその日から次の4つが使えます。</p>
-    <div class="merits">
-      <div class="merit"><span class="mn">01</span><h3>団サポが最大レベル</h3><p>団サポは、レベルが高いほど効果が大きくなります。ひるブル団の騎空艇と団サポは、すべて最大レベルです。</p></div>
-      <div class="merit"><span class="mn">02</span><h3>古戦場を団で戦える</h3><p>古戦場は、騎空団どうしで競うイベントです。いまは本戦出場を目指しています。</p></div>
-      <div class="merit"><span class="mn">03</span><h3>ドレッドバラージュも団で協力</h3><p>団員で協力して強敵を倒すイベントです。団に入っていると、報酬が手に入りやすくなります。</p></div>
-      <div class="merit"><span class="mn">04</span><h3>お昼の救援に強い</h3><p>団長はお昼に遊ぶことが多いです。昼間に救援を出したい方におすすめです。</p></div>
-    </div>
-  </section>
-
-  <section class="reveal" id="about">
-    <div class="sec-head"><p class="en">About</p><h2><span class="t">どんな団？</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <p>古戦場の本戦出場を目指して、マイペースに楽しむ騎空団です。</p>
-    <p>リアル優先で、自分のペースで遊べます。</p>
-    <p>アクティブは団長を含めて3〜4人の、少人数の団です。手伝ってほしいクエストがあれば、気軽にマルチを貼ってください。</p>
-    <p class="note">連絡は団チャだけで行います。Discordなどの外部サービスは使いません。</p>
-  </section>
-
-  <section class="reveal" id="goal">
-    <div class="sec-head"><p class="en">Goal</p><h2><span class="t">目標</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <p>古戦場で、少しずつ上を目指していきます。</p>
-    <div class="goals">
-      <div class="goal">
-        <span class="when">いま</span>
-        <p class="what">本戦出場</p>
-      </div>
-      <div class="goal next">
-        <span class="when">人が増えたら</span>
-        <p class="what">A本戦突破</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="reveal" id="welcome">
-    <div class="sec-head"><p class="en">Welcome</p><h2><span class="t">こんな方を歓迎します</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <ul class="check">
-      <li>まだ騎空団に入っていない方</li>
-      <li>古戦場を、仲間と一緒に楽しみたい方</li>
-      <li>お昼に救援を出すことが多い方</li>
-      <li>リアルを優先して、自分のペースで遊びたい方</li>
-      <li>初心者の方、友だちと一緒に入りたい方（セット入団）</li>
+  <div class="lead">
+    <p class="en-orn"><span>Welcome Aboard</span></p>
+    <p class="tagline">ひとりの空って、<br>ちょっともったいない。<br>団に入ると、もっと遊べます。</p>
+    <ul class="pills">
+      <li>古戦場の本戦を目指す</li>
+      <li>団サポ最大レベル</li>
+      <li>ノルマなし</li>
     </ul>
+    <div class="cta"><a class="btn" href="#join">入団の流れを見る</a><a class="btn btn-sub" href="notes/">攻略ノートを見る</a></div>
+  </div>
 
-    <h3>入団の条件</h3>
-    <ol class="num" style="margin-top:12px">
-      <li>ランクが100以上であること</li>
-      <li>社会常識があること</li>
-      <li>グラブルが好きなこと</li>
-    </ol>
-  </section>
+  <nav class="toc" aria-label="目次">
+    <a href="#merit">団に入ると</a>
+    <a href="#about">どんな団？</a>
+    <a href="#goal">目標</a>
+    <a href="#welcome">歓迎する方</a>
+    <a href="#rules">ルール</a>
+    <a href="#leave">退団について</a>
+    <a href="#join">入団の流れ</a>
+    <a href="#faq">よくある質問</a>
+  </nav>
 
+  <main>
 
-  <section class="reveal" id="rules">
-    <div class="sec-head"><p class="en">Rules</p><h2><span class="t">団のルール</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <p class="note" style="margin-bottom:16px">みんなが気持ちよく遊べるように、5つだけお願いしています。</p>
-    <div class="rules">
-      <div class="rule">
-        <h3><span class="n">1</span>団サポ</h3>
-        <p>切れていたら、誰でも発動してください。</p>
-        <div class="sub">
-          <b>ふだん</b>：ポーション・ドロップ・奥義を固定します。残りの1枠は、発動する人が自由に選んでください。<br>
-          <b>古戦場の期間中</b>：ポーション・ドロップ・奥義・有利属性攻撃にします。
+    <section class="reveal" id="merit">
+      <div class="sec-head">
+        <p class="en">Merits</p>
+        <h2><span class="t">団に入るとできること</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <p>グラブルは、騎空団に入るとできることが増えます。ひるブル団なら、入団したその日から次の4つが使えます。</p>
+      <div class="merits">
+        <div class="merit"><span class="mn">01</span>
+          <h3>団サポが最大レベル</h3>
+          <p>団サポは、レベルが高いほど効果が大きくなります。ひるブル団の騎空艇と団サポは、すべて最大レベルです。</p>
+        </div>
+        <div class="merit"><span class="mn">02</span>
+          <h3>古戦場を団で戦える</h3>
+          <p>古戦場は、騎空団どうしで競うイベントです。いまは本戦出場を目指しています。</p>
+        </div>
+        <div class="merit"><span class="mn">03</span>
+          <h3>ドレッドバラージュも団で協力</h3>
+          <p>団員で協力して強敵を倒すイベントです。団に入っていると、報酬が手に入りやすくなります。</p>
+        </div>
+        <div class="merit"><span class="mn">04</span>
+          <h3>お昼の救援に強い</h3>
+          <p>団長はお昼に遊ぶことが多いです。昼間に救援を出したい方におすすめです。</p>
         </div>
       </div>
-      <div class="rule">
-        <h3><span class="n">2</span>自発放置</h3>
-        <p>救援に入った人の負担になるので、しないでください。</p>
-      </div>
-      <div class="rule">
-        <h3><span class="n">3</span>マルチ（団栄誉）</h3>
-        <p>火力や立ち回りは気にせず、救援に入ってください。</p>
-        <p>ディールは、自発した人を優先してください。</p>
-        <p>救援のあとに貼り返すルールはありません。</p>
-        <div class="sub">団栄誉を確実に稼ぎたいときは、部屋を立ててください。部屋のルールは、集まった人で決めてから始めてください。</div>
-      </div>
-      <div class="rule">
-        <h3><span class="n">4</span>団チャ</h3>
-        <p>ログインしたら、さかのぼって連絡事項を読んでください。</p>
-        <p>連絡事項には、返事をお願いします。</p>
-      </div>
-      <div class="rule">
-        <h3><span class="n">5</span>古戦場</h3>
-        <p>ノルマはありません。</p>
-        <p>参加できないときは、必ず事前に団チャで伝えてください。</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="reveal" id="leave">
-    <div class="sec-head"><p class="en">Leaving</p><h2><span class="t">退団について</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <div class="why">
-      この団は、都合で遊べない仲間がいるときに、<b>ほかのみんなで支え合う</b>ことを大切にしています。支え合うには、おたがいの様子がわかることが必要です。
-    </div>
-    <p>そのため、次の場合は退団をお願いすることがあります。</p>
-    <ol class="num" style="margin-top:12px">
-      <li>連絡がないまま、長い期間ログインしない</li>
-      <li>団チャの連絡事項に返事をしない</li>
-      <li>連絡がないまま、古戦場に参加しない</li>
-    </ol>
-    <p class="note" style="margin-top:16px">古戦場の貢献度の高い・低いは関係ありません。参加しているかどうかだけを見ています。</p>
-  </section>
+    <section class="reveal" id="about">
+      <div class="sec-head">
+        <p class="en">About</p>
+        <h2><span class="t">どんな団？</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <p>古戦場の本戦出場を目指して、マイペースに楽しむ騎空団です。</p>
+      <p>リアル優先で、自分のペースで遊べます。</p>
+      <p>アクティブは団長を含めて3〜4人の、少人数の団です。手伝ってほしいクエストがあれば、気軽にマルチを貼ってください。</p>
+      <p class="note">連絡は団チャだけで行います。Discordなどの外部サービスは使いません。</p>
+    </section>
 
-  <section class="reveal" id="join">
-    <div class="sec-head"><p class="en">How to Join</p><h2><span class="t">入団の流れ</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <ol class="steps">
-      <li>
-        フレンドのID検索で、団長のIDを入力します。
-        <div class="idbox">
-          <span>団長 ミソシル<br><span class="id" id="leaderId">8900592</span></span>
-          <button class="copy" type="button" data-copy="8900592">IDをコピー</button>
+    <section class="reveal" id="goal">
+      <div class="sec-head">
+        <p class="en">Goal</p>
+        <h2><span class="t">目標</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <p>古戦場で、少しずつ上を目指していきます。</p>
+      <div class="goals">
+        <div class="goal">
+          <span class="when">いま</span>
+          <p class="what">本戦出場</p>
         </div>
-      </li>
-      <li>団長のプロフィールを開きます。</li>
-      <li>「i」ボタンから挨拶を送り、入団したいことを伝えます。</li>
-      <li>入団申請をします。</li>
-    </ol>
-  </section>
+        <div class="goal next">
+          <span class="when">人が増えたら</span>
+          <p class="what">A本戦突破</p>
+        </div>
+      </div>
+    </section>
 
-  <section class="reveal" id="faq">
-    <div class="sec-head"><p class="en">Q &amp; A</p><h2><span class="t">よくある質問</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <details>
-      <summary>初心者ですが大丈夫ですか？</summary>
-      <p>大丈夫です。初心者向けの解説を「<a href="notes/">攻略ノート</a>」にまとめています。わからないことは、団チャで気軽に聞いてください。</p>
-    </details>
-    <details>
-      <summary>ノルマはありますか？</summary>
-      <p>ありません。</p>
-    </details>
-    <details>
-      <summary>お昼以外に遊んでもいいですか？</summary>
-      <p>もちろんです。好きな時間に遊んでください。</p>
-    </details>
-    <details>
-      <summary>古戦場を休みたいときは、どうすればいいですか？</summary>
-      <p>団チャで事前に伝えてください。</p>
-    </details>
-    <details>
-      <summary>Discordは使いますか？</summary>
-      <p>使いません。連絡は団チャだけです。</p>
-    </details>
-  </section>
+    <section class="reveal" id="welcome">
+      <div class="sec-head">
+        <p class="en">Welcome</p>
+        <h2><span class="t">こんな方を歓迎します</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <ul class="check">
+        <li>まだ騎空団に入っていない方</li>
+        <li>古戦場を、仲間と一緒に楽しみたい方</li>
+        <li>お昼に救援を出すことが多い方</li>
+        <li>リアルを優先して、自分のペースで遊びたい方</li>
+        <li>初心者の方、友だちと一緒に入りたい方（セット入団）</li>
+      </ul>
 
-  <section class="reveal message" id="message">
-    <div class="sec-head"><p class="en">Message</p><h2><span class="t">団長より</span><span class="hline" aria-hidden="true"></span></h2></div>
-    <p>昼に飛ぶ騎空団「ひるブル団」へようこそ！</p>
-    <p>「ひるブル団」の「ひる」は、もともと「お昼にアサルトタイムが欲しいんだっ！」という人のために付けた名前です。いまは、お昼や日中にも遊んでいる人がいる団、という意味で使っています。</p>
-    <p>僕自身、絶対的にリアル優先です。リアルガチで！ なので、みなさんにも無理なプレイはお願いしません。</p>
-    <p>そのかわり、都合で稼げない仲間がいるときは「その分支えてやるぜぇ！」くらいの気持ちで、見捨てず、諦めず、一緒に支えてほしいです。</p>
-    <p>支え合いながら、一緒にイスタルシアを目指しましょう！ 困ったことがあれば、何でも気軽に相談してね。</p>
-    <p>ゲーム内での挨拶、お待ちしています！</p>
-    <p class="sign">団長 ミソシル</p>
+      <h3>入団の条件</h3>
+      <ol class="num" style="margin-top:12px">
+        <li>ランクが100以上であること</li>
+        <li>マナーを守ってやりとりできること</li>
+        <li>グラブルが好きなこと</li>
+      </ol>
+    </section>
 
-    <div class="profile">
-      <h3>団長プロフィール</h3>
-      <dl>
-        <div><dt>Rank</dt><dd>272<span class="asof">（2026年10月2日時点）</span></dd></div>
-        <div><dt>得意属性</dt><dd><span class="tag">水</span><span class="tag">光</span></dd></div>
-        <div><dt>プレイスタイル</dt><dd><span class="tag">まったり</span><span class="tag">古戦場</span></dd></div>
-        <div><dt>活動時間</dt><dd><span class="tag">毎日</span></dd></div>
-        <div><dt>ジョブ</dt><dd><span class="tag">ファイター・オリジン</span><span class="tag">ランサー・オリジン</span><span class="tag">ウィザード・オリジン</span></dd></div>
-        <div><dt>マルチバトル</dt><dd><span class="tag">クリア目的</span><span class="tag">周回</span><span class="tag">ドロップ</span></dd></div>
-      </dl>
-    </div>
 
-    <div class="xembed">
-      <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true">
-        <a href="https://twitter.com/misoshiru_now/status/2105971966666850585">団長のプロフィール画像をXで見る</a>
-      </blockquote>
-    </div>
-  </section>
+    <section class="reveal" id="rules">
+      <div class="sec-head">
+        <p class="en">Rules</p>
+        <h2><span class="t">団のルール</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <p class="note" style="margin-bottom:16px">みんなが気持ちよく遊べるように、5つだけお願いしています。</p>
+      <div class="rules">
+        <div class="rule">
+          <h3><span class="n">1</span>団サポ</h3>
+          <p>切れていたら、誰でも発動してください。</p>
+          <div class="sub">
+            <b>ふだん</b>：ポーション・ドロップ・奥義を固定します。残りの1枠は、発動する人が自由に選んでください。<br>
+            <b>古戦場の期間中</b>：ポーション・ドロップ・奥義・有利属性攻撃にします。
+          </div>
+        </div>
+        <div class="rule">
+          <h3><span class="n">2</span>自発放置</h3>
+          <p>救援に入った人の負担になるので、しないでください。</p>
+        </div>
+        <div class="rule">
+          <h3><span class="n">3</span>マルチ（団栄誉）</h3>
+          <p>火力や立ち回りは気にせず、救援に入ってください。</p>
+          <p>ディールは、自発した人を優先してください。</p>
+          <p>救援のあとに貼り返すルールはありません。</p>
+          <div class="sub">団栄誉を確実に稼ぎたいときは、部屋を立ててください。部屋のルールは、集まった人で決めてから始めてください。</div>
+        </div>
+        <div class="rule">
+          <h3><span class="n">4</span>団チャ</h3>
+          <p>ログインしたら、さかのぼって連絡事項を読んでください。</p>
+          <p>連絡事項には、返事をお願いします。</p>
+        </div>
+        <div class="rule">
+          <h3><span class="n">5</span>古戦場</h3>
+          <p>ノルマはありません。</p>
+          <p>参加できないときは、必ず事前に団チャで伝えてください。</p>
+        </div>
+      </div>
+    </section>
 
-</main>
+    <section class="reveal" id="leave">
+      <div class="sec-head">
+        <p class="en">Leaving</p>
+        <h2><span class="t">退団について</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <div class="why">
+        この団は、都合で遊べない仲間がいるときに、<b>ほかのみんなで支え合う</b>ことを大切にしています。支え合うには、おたがいの様子がわかることが必要です。
+      </div>
+      <p>そのため、次の場合は退団をお願いすることがあります。</p>
+      <ol class="num" style="margin-top:12px">
+        <li>連絡がないまま、長い期間ログインしない</li>
+        <li>団チャの連絡事項に返事をしない</li>
+        <li>連絡がないまま、古戦場に参加しない</li>
+      </ol>
+      <p class="note" style="margin-top:16px">古戦場の貢献度の高い・低いは関係ありません。参加しているかどうかだけを見ています。</p>
+    </section>
 
-<footer>
-  <a class="foot-link" href="notes/">攻略ノート（初心者向けの解説）</a><br>
-  このページは、騎空団「ひるブル団」の団員募集ページです。<br>
-  株式会社Cygamesおよび「グランブルーファンタジー」公式とは関係ありません。
-  <br><span class="rights">ゲーム画像の著作権は、株式会社Cygamesに帰属します。© Cygames, Inc.<br>
-  掲載内容に問題がある場合は、<a href="https://x.com/misoshiru_now" target="_blank" rel="noopener">X（@misoshiru_now）</a>までご連絡ください。すぐに削除します。</span>
-</footer>
+    <section class="reveal" id="join">
+      <div class="sec-head">
+        <p class="en">How to Join</p>
+        <h2><span class="t">入団の流れ</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <ol class="steps">
+        <li>
+          フレンドのID検索で、団長のIDを入力します。
+          <div class="idbox">
+            <span>団長 ミソシル<br><span class="id" id="leaderId">8900592</span></span>
+            <button class="copy" type="button" data-copy="8900592">IDをコピー</button>
+          </div>
+        </li>
+        <li>団長のプロフィールを開きます。</li>
+        <li>「i」ボタンから挨拶を送り、入団したいことを伝えます。</li>
+        <li>入団申請をします。</li>
+      </ol>
+    </section>
 
-<div class="toast" id="toast" role="status" aria-live="polite">IDをコピーしました</div>
+    <section class="reveal" id="faq">
+      <div class="sec-head">
+        <p class="en">Q &amp; A</p>
+        <h2><span class="t">よくある質問</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <details>
+        <summary>初心者ですが大丈夫ですか？</summary>
+        <p>大丈夫です。初心者向けの解説を「<a href="notes/">攻略ノート</a>」にまとめています。わからないことは、団チャで気軽に聞いてください。</p>
+      </details>
+      <details>
+        <summary>ノルマはありますか？</summary>
+        <p>ありません。</p>
+      </details>
+      <details>
+        <summary>お昼以外に遊んでもいいですか？</summary>
+        <p>もちろんです。好きな時間に遊んでください。</p>
+      </details>
+      <details>
+        <summary>古戦場を休みたいときは、どうすればいいですか？</summary>
+        <p>団チャで事前に伝えてください。</p>
+      </details>
+      <details>
+        <summary>Discordは使いますか？</summary>
+        <p>使いません。連絡は団チャだけです。</p>
+      </details>
+    </section>
 
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-<script>
-  document.querySelectorAll('[data-copy]').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var text = btn.getAttribute('data-copy');
-      var done = function(){
-        var t = document.getElementById('toast');
-        t.classList.add('show');
-        setTimeout(function(){ t.classList.remove('show'); }, 1800);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(text); done(); });
-      } else { fallback(text); done(); }
+    <section class="reveal message" id="message">
+      <div class="sec-head">
+        <p class="en">Message</p>
+        <h2><span class="t">団長より</span><span class="hline" aria-hidden="true"></span></h2>
+      </div>
+      <p>昼に飛ぶ騎空団「ひるブル団」へようこそ！</p>
+      <p>「ひるブル団」の「ひる」は、もともと「お昼にアサルトタイムが欲しいんだっ！」という人のために付けた名前です。いまは、お昼や日中にも遊んでいる人がいる団、という意味で使っています。</p>
+      <p>僕自身、絶対的にリアル優先です。リアルガチで！ なので、みなさんにも無理なプレイはお願いしません。</p>
+      <p>そのかわり、都合で稼げない仲間がいるときは「その分支えてやるぜぇ！」くらいの気持ちで、見捨てず、諦めず、一緒に支えてほしいです。</p>
+      <p>支え合いながら、一緒にイスタルシアを目指しましょう！ 困ったことがあれば、何でも気軽に相談してね。</p>
+      <p>ゲーム内での挨拶、お待ちしています！</p>
+      <p class="sign">団長 ミソシル</p>
+
+      <div class="profile">
+        <h3>団長プロフィール</h3>
+        <dl>
+          <div>
+            <dt>Rank</dt>
+            <dd>272<span class="asof">（2026年10月2日時点）</span></dd>
+          </div>
+          <div>
+            <dt>得意属性</dt>
+            <dd><span class="tag">水</span><span class="tag">光</span></dd>
+          </div>
+          <div>
+            <dt>プレイスタイル</dt>
+            <dd><span class="tag">まったり</span><span class="tag">古戦場</span></dd>
+          </div>
+          <div>
+            <dt>活動時間</dt>
+            <dd><span class="tag">毎日</span></dd>
+          </div>
+          <div>
+            <dt>ジョブ</dt>
+            <dd><span class="tag">ファイター・オリジン</span><span class="tag">ランサー・オリジン</span><span class="tag">ウィザード・オリジン</span>
+            </dd>
+          </div>
+          <div>
+            <dt>マルチバトル</dt>
+            <dd><span class="tag">クリア目的</span><span class="tag">周回</span><span class="tag">ドロップ</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="xembed">
+        <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true">
+          <a href="https://twitter.com/misoshiru_now/status/2105971966666850585">団長のプロフィール画像をXで見る</a>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <a class="foot-link" href="notes/">攻略ノート（初心者向けの解説）</a><br>
+    このページは、騎空団「ひるブル団」の団員募集ページです。<br>
+    株式会社Cygamesおよび「グランブルーファンタジー」公式とは関係ありません。
+    <br><span class="rights">ゲーム画像の著作権は、株式会社Cygamesに帰属します。© Cygames, Inc.<br>
+      掲載内容に問題がある場合は、<a href="https://x.com/misoshiru_now" target="_blank"
+        rel="noopener">X（@misoshiru_now）</a>までご連絡ください。すぐに削除します。</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">IDをコピーしました</div>
+
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.getAttribute('data-copy');
+        var done = function () {
+          var t = document.getElementById('toast');
+          t.classList.add('show');
+          setTimeout(function () { t.classList.remove('show'); }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () { fallback(text); done(); });
+        } else { fallback(text); done(); }
+      });
     });
-  });
-  function fallback(text){
-    var ta = document.createElement('textarea');
-    ta.value = text; document.body.appendChild(ta); ta.select();
-    try { document.execCommand('copy'); } catch(e) {}
-    document.body.removeChild(ta);
-  }
+    function fallback(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (e) { }
+      document.body.removeChild(ta);
+    }
 
-  // スクロールでふわっと表示
-  (function(){
-    var els=document.querySelectorAll('.reveal');
-    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-in')});return;}
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target);} });
-    },{rootMargin:'0px 0px -10% 0px'});
-    els.forEach(function(e){io.observe(e)});
-  })();
-</script>
+    // スクロールでふわっと表示
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-in') }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -10% 0px' });
+      els.forEach(function (e) { io.observe(e) });
+    })();
+  </script>
 </body>
+
 </html>
